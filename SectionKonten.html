@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section / Conten website</title>
+    <style>
+        /* Bintang Ini digunakan untuk menampilkan keseluruhan website */
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        section{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        section.menu_section{
+            position: relative;
+            background-color: deeppink;
+            text-align: center;
+            border: 2px solid lightpink; 
+        }
+        section.menu_section::before
+        section.menu_section::after{
+            position: absolute;
+            contain: "";
+            width: 100%;
+            text-align: center;
+            height: 80px;
+            background-size: cover;
+            top: -60px;
+            left: 0;
+        }
+        section.menu_section::after{
+            height: 60px;
+            top: unset;
+            border: 60px;
+        }
+        section.menu_section h1{
+            margin-bottom: 20px;
+            width: 100%;
+        }
+        section.menu_section>p{
+            font-size: 16px;
+            margin-bottom: 40px;
+            width: 100px;
+            border: 2px solid lightpink;
+        }
+        div.produk{
+            padding: 20px;
+            width: 25%;
+        }
+        div.produk img{
+            transition: all, 0.4s ease;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px -2px pink;
+        }
+        div.produk img:hover {
+            transform: scale(0.9);
+            border-radius: 50px;
+        }
+        div.produk p{
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <section class="menu_section">
+        <H1>Menampilkan Menu - Menu Diwebsite</H1>
+        <P>Nikmati Menu -Menu Yang Ditampilkan Didalam Website</P>
+
+        <div class="produk">
+            <img src="kopi.jpg" alt="Kopi Susu" height="200px" width="200px">
+            <P>Kopi Susu</P>
+        </div>
+        <div class="produk">
+            <img src="o.jpg" alt="Kopi Hitam" height="200px" width="200px">
+            <P>Kopi Hitam</P>
+        </div>
+    </section>
+</body>
+</html>

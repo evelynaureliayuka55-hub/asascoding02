@@ -1,0 +1,24 @@
+body{
+    background-color: gray;
+}
+
+.pic1 {
+    width: 800px;
+    height: 200px;
+    background-color: rgb(226, 129, 32);
+    background-position: center center;
+    background-size: 20px;
+}
+ .pic2 {
+    width: 100px;
+    height: 150px;
+    background: red 
+    bottom left no-repeat;
+    border: 2px solid red;
+ }
+ .pic3 {
+    width: 300px;
+    height: 150px;
+    background-image:url(mantap.png) ;
+    background-position: center top;
+ }

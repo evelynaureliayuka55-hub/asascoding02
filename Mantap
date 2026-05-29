@@ -1,0 +1,12 @@
+   <section class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Selamat Datang di Bukit Golf</h1>
+            <p>Nikmati pengalaman kuliner dan rekreasi terbaik</p>
+            <br>
+            <div class="hero-cta">
+                <a class="btn outline" href="#">Liat Menu</a>
+                <a class="btn filled" href="#">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>

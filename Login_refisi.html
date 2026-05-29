@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Refisi</title>
+    <style>
+        body {
+            background-color: black;
+            height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .login-container {
+            position: relative;
+            background-color: blue;
+            padding: 40px;
+            border-radius: 12px;
+            margin-top: 10%;
+            /* top=atas ke bawah dan bottom sebaliknya */
+            margin-left: 35%;
+            margin: 10% 0 0 35%;
+            width: 300px;
+            box-shadow: 0 0 15px rgb(3, 24, 255);
+            color: aqua
+        }
+
+        .login-container::before,
+        .login-container::after {
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 15px;
+            border: 2px solid rgb(0, 200, 255);
+            z-index: -1;
+        }
+
+        .login-container::before {
+            border: 2px solid rgb(62, 62, 248)
+        }
+
+        .login-container::after {
+            border: 2px solid rgb(1, 158, 255);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .login-container h2 span:first-child {
+            color: deepskyblue;
+        }
+
+        .login-container h2 span:last-child {
+            color: darkturquoise;
+        }
+
+        .login-container label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .login-container input[type="text"],
+        .login-container input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 14px;
+            border: none;
+            border-radius: 6px;
+            outline: none;
+        }
+        .login-container input[type="text"]:focus,
+        .login-container input[type="password"]:focus
+        {
+            border: 2px solid skyblue;
+            background-color: cyan;
+            color: cyan;
+        } 
+        .btn-container {
+            display: flex;
+            justify-content: space-between;
+        }
+        .btn {
+            width: 35%;
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            background-color: deepskyblue;
+            color: darkblue;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0,3s;
+        }
+        .btn:hover{
+            background-color: lightskyblue;
+            color:rgb(0, 200, 255);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <h2><span>F</span>orm <span>L</span>ogin</h2>
+        <form action="">
+            <label for="Username">Username</label>
+            <input type="text" id="username" name="username">
+            <label for="password">Password</label>
+            <!-- type = password untuk password -->
+            <input type="password" id="password" name="password">
+            <div class="btn-containner">
+                <button type="submit" class="btn">Submit</button>
+                <button type="Reset" class="btn">Batal</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

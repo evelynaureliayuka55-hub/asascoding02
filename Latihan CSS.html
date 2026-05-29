@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenis - Jenis CSS</title>
+    <!-- ini cara membuat css exsternal -->
+    <link rel="stylesheet" href="style.css">
+    <!-- disini cara membuat internal -->
+    <style>
+        table {
+            border: 2px solid black;
+            width: 100%;
+            margin: 0;
+            padding: 25px;
+        }
+
+        tr {
+            padding: 15px;
+            border-radius: 3px;
+        }
+
+        td {
+            background-color: rgb(0, 255, 0);
+            padding: 10px;
+        }
+
+        td:nth-child(even) {
+            background-color: blue;
+        }
+
+        td:hover {
+            background-color: purple;
+            color: black;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Tambahkan CSS inline -->
+    <table>
+        <tr><!-- Contoh CSS inline (untuk CSS inline menggunakan style di dalam tag html) -->
+            <th style="background-color: red; padding: 15px; color: rgb(0, 0, 0);">No</th>
+            <th style="background-color: yellow; padding: 15px; color: rgb(0, 0, 0);">Nama</th>
+            <th style="background-color: orange; padding: 15px; color: rgb(0, 0, 0);">Kelas</th>
+        </tr>
+        <tr>
+            <td>1.
+            </td>
+            <td>Evelyn
+            </td>
+            <td>Kelas 7D
+            </td>
+        </tr>
+        <tr>
+            <td>2.
+            </td>
+            <td>Sachi
+            </td>
+            <td>Kelas 7D
+            </td>
+        </tr>
+        <tr>
+            <td>3.
+            </td>
+            <td>Timmy
+            </td>
+            <td>Kelas 7D
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

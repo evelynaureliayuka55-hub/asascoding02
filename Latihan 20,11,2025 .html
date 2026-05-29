@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coffee Shop</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: black;
+            background-color: black;
+        }
+
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px 48px;
+            z-index: 30;
+        }
+
+        .brand {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 45px;
+            font-weight: 700px;
+            letter-spacing: 2px;
+            color: greenyellow;
+        }
+
+        .nav {
+            display: flex;
+            gap: 23px;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .nav a {
+            color: antiquewhite;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav a.active {
+            color: gold;
+        }
+
+        .nav a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            top: 0;
+            width: 3px;
+            height: 2px;
+            transition: width 0.03 ease;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 200px 28px 80px;
+            background-size: cover;
+            background-position: center center;
+            position: relative;
+            background-image: url(kopi.jpg);
+            height: 549px;
+        }
+        
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            z-index: 0;
+            inset: 0;
+        }
+
+        .hero-inner {
+            position: relative;
+            /* z-indez digunakan untuk garis miring / diagonal pada index */
+            /* y-indez digunakan untuk garis Lurus / Vertikal pada index*/
+            /* x-indez digunakan untuk garis Mendatar / Horizontal pada index*/
+            z-index: 2;
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .subhead {
+            font-size: 30px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .headline {
+            font-size: 40px;
+            line-height: 0.9;
+            font-weight: 700;
+            letter-spacing: 6px;
+            margin-top: 40px;
+            color: white;
+            text-transform: uppercase;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .hint {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 14px;
+            text-align: center;
+            font-size: 13px;
+            color: black;
+
+        }
+
+        .btn {
+            width: 100px;
+            height: 40px;
+            border-radius: 30px;
+            text-align: center;
+            padding-bottom: 9px;
+            margin-left: 500px;
+            font-size: 11px;
+            color: green;
+            cursor: pointer;
+            transition: 0, 3s;
+            border: 2px solid green;
+        }
+
+        .tugas {
+            width: 100px;
+            height: 40px;
+            border-radius: 30px;
+            text-align: center;
+            padding-bottom: 9px;
+            margin-left: 10px;
+            font-size: 11px;
+            color: green;
+            cursor: pointer;
+            transition: 0, 3s;
+        }
+
+        .container h2 span:first-child {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container h2 span:last-child {
+            color: green;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+            padding-bottom: 20px;
+            margin-top: 310px;
+            color: white;
+        }
+
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: navy;
+            color: white;
+        }
+        .header{
+            color: white;
+
+        }
+        span{
+            color: rgb(0, 255, 0);
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand">Evelyn</div>
+        <nav class="nav">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Service</a>
+            <a href="">Resume</a>
+            <a href="">Portopolio</a>
+            <a href="">Blog</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" role="banner">
+            <div class="arrow-left"></div>
+            <div class="hero-inner">
+                <div class="headline">I Am Web Designer</div>
+            </div>
+            <div class="arrow-right"></div>
+            
+        </section>
+        <div class="btn-containner">
+            <button type="Ordernow" class="btn">View Work</button>
+            <button type="Purchase" class="tugas">Hire Me</button>
+        </div>
+        <div class="header">
+            <h3 class="section-title">AboutMySelf</h3>
+            <div class="about-me-content">
+                <div class="about-image-container">
+                    <img src="o.jpg" alt="" class="about-image">
+                </div>
+                <div class="about-text-container">
+                    <p class="greeting">Hello! I am <span>Evelyn Aurelia Yuka</span></p>
+                    <h4 class="about-headline"> Iam Creative Ui & Ux Designer</h4>
+                    <p class="about-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam
+                        laudantium nemo ratione earum dicta dolorum repellat, velit blanditiis. Impedit vel ratione
+                        distinctio minus commodi quia saepe eveniet, cumque earum quas quidem odio omnis blanditiis
+                        tenetur sed porro maiores nemo quo voluptates iste ex ea hic ipsa quisquam. Necessitatibus ab
+                        autem et obcaecati quae officia tenetur aperiam, dicta ullam, eveniet nostrum ipsa voluptatum
+                        dolorum error excepturi voluptatem similique aut praesentium totam assumenda corrupti laborum ut
+                        mollitia aspernatur. Recusandae maiores sunt odit eveniet, veritatis temporibus id ipsum, fugiat
+                        quam reiciendis adipisci ipsa modi minus alias laudantium. Mollitia repellat assumenda animi
+                        consectetur optio!</p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

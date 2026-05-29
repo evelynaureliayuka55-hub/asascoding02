@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            font-family: 'Montserrat' , system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif;
+            background: white;
+            color: blue;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smooting: grayscale;
+        }
+        .wrap{
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 56px 20px;
+        }
+        .heading{
+            text-align: center;
+            margin-bottom: 44px;
+        }
+
+        .heading .kecil{
+            display: block;
+            font-size: 13px;
+            letter-spacing: 6px;
+            color: blue;
+            margin-bottom: 12px;
+        }
+
+        .heading h1{
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            margin: 0;
+            color: blue;
+        }
+        .services-grid{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 36px 40px;
+            align-items: start;
+        }
+
+        .service-card{
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        .service-image{
+            width: 220px;
+            height: 220px;
+            flex: 0 0 220px;
+            overflow: hidden;
+            border-radius: 4px;
+            background: dodgerblue;
+            display: inline-block;
+        }
+
+        .service-image img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .service-body{
+            flex: 1 1 auto;
+        }
+
+        .icon{
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: ;
+            color: aqua;
+            font-weight: 700;
+            margin-right: 12px;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .service-title{
+            display: flex;
+            align-items: center;
+            margin: 0 0 10px;
+            font-size: 20px;
+            font-weight: 700;
+            color: black;
+        }
+
+        .service-desc{
+            margin: 0;
+            color: blue;
+            line-height: 1.7;
+        }
+        .service-card:hover .service-image{
+            transform: scale(1.02);
+            transition: transfrom 220ms ease;
+        }
+
+        @media (max-width:1000px) {
+            .services-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .service-image{
+                width: 180px;
+                height: 180px;
+                flex-basis: 180px;
+            }
+
+            .heading h1{
+                font-size: 48px;
+            }
+        }
+
+        @media (max-width:700px) {
+            .services-grid{
+                grid-template-columns: 1fr;
+                gap: 26px;
+            }
+
+            .service-card{
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .service-image{
+                width: 100%;
+                height: 260px;
+                flex-basis: auto;
+            }
+
+            .service-body{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <header class="heading">
+            <span class="kecil">OUR SERVICES</span>
+            <h1>Fres & Organisasi Beans</h1>
+        </header>
+
+        <section class="services-grid">
+            <article class="service-card">
+                <div class="service-image"><img src="o.jpg" alt="delivery"></div>
+                <div class="service-body">
+                    <h3 class="service-title"><span class="icon">🚚</span>Fastest Door Delivery</h3>
+                    <p class="service-desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus
+                        porro officia aut, nesciunt aperiam natus, laboriosam asperiores dignissimos suscipit laborum
+                        dolores laudantium, quasi deserunt quae voluptatibus facere tenetur vel autem.</p>
+                </div>
+            </article>
+            <article class="service-card">
+                <div class="service-image"><img src="download.jpg" alt="delivery"></div>
+                <div class="service-body">
+                    <h3 class="service-title"><span class="icon">🚚</span>Fastest Door Delivery</h3>
+                    <p class="service-desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus
+                        porro officia aut, nesciunt aperiam natus, laboriosam asperiores dignissimos suscipit laborum
+                        dolores laudantium, quasi deserunt quae voluptatibus facere tenetur vel autem.</p>
+                </div>
+            </article>
+            <article class="service-card">
+                <div class="service-image"><img src="Husky.jpg" alt="delivery"></div>
+                <div class="service-body">
+                    <h3 class="service-title"><span class="icon">🚚</span>Fastest Door Delivery</h3>
+                    <p class="service-desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus
+                        porro officia aut, nesciunt aperiam natus, laboriosam asperiores dignissimos suscipit laborum
+                        dolores laudantium, quasi deserunt quae voluptatibus facere tenetur vel autem.</p>
+                </div>
+            </article>
+               <article class="service-card">
+                <div class="service-image"><img src="download.jpg" alt="delivery"></div>
+                <div class="service-body">
+                    <h3 class="service-title"><span class="icon">🚚</span>Fastest Door Delivery</h3>
+                    <p class="service-desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus
+                        porro officia aut, nesciunt aperiam natus, laboriosam asperiores dignissimos suscipit laborum
+                        dolores laudantium, quasi deserunt quae voluptatibus facere tenetur vel autem.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>

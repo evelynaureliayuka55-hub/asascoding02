@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 2 .html</title>
+</head>
+<body>
+    <header>
+    <h1>Selamat Datang di Halaman Contoh HTML</h1>
+    <p>Ini adalah contoh komprehensif penggunaan tag HTML dasar</p>
+    <nav>
+            <!--untuk "#" digunakan untuk membaca Id-->
+            <a href="#Tentang kami">Tentang kami</a>
+            <a href="#Layanan">Layanan</a>
+            <a href="#Kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="Tentang Kami">
+            <h3>Tentang Kami</h3>
+            <p>Kami adalah organisasi yang berdedikasi untuk memberikan solusi inovatif. Kami percaya pada kekuatan pengetahuan dan kolaborasi</p>
+            <p>Berikut adalah beberapa poin penting:</p>
+            <ul>
+                <li>Misi kami adalah memberikan yang terbaik.</li>
+                <li>Visi kami adalah menjadi pemimpin pasar.</li>
+                <li>Nilai-nilai kami mencangkup inteegritas dan inovasi</li>
+            </ul>
+            <p>Anda bisa mengunjungi halaman <a href="#resmi kami">resmi kami</a> untuk info lebih lanjut.</p>
+         </section>
+         <section id="Layanan kami">
+            <h3>Layanan Kami</h3>
+            <p>Kami menyediakan berbagai layanan:</p>
+            <ol>
+                <li>Pengembangan Web</li>
+                <li>Design Grafis</li>
+                <li>Konsultasi IT</li>
+            </ol>
+         </section>
+         <section id="Tabel Harga Layanan">
+            <h3>Tabel Harga Layanan</h3>
+            <table border="1">
+                <tr>
+                    <th>Layanan</th>
+                    <th>Deskripsi</th>
+                    <th>Harga (IDR)</th>
+                </tr>
+                <tr>
+                    <td>Pengembangan Web Dasar</td>
+                    <td>Situs web statis sederhana</td>
+                    <td>5.000.000</td>
+                </tr>
+                <tr>
+                    <td>Design Logo</td>
+                    <td>Design logo profesional</td>
+                    <td>1.500.000</td>
+                </tr>
+                <tr>
+                    <td>Konsultasi Per Jam</td>
+                    <td>Sesi Konsultasi 1 Jam</td>
+                    <td>500.000</td>
+                </tr>
+            </table>
+         </section>
+         <section id="Hubungi Kami">
+            <h3>Hubungi Kami</h3>
+            <p>Informasi Kontak Anda</p>
+            
+
+        <from id="contactFrom">
+            <div class="From-group">
+                <label for="namalengkap:">Nama Lengkap:</label>
+                <input type="text" id="namalengkap:" name="namalengkap:" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email:">Email:</label>
+                <input type="email:" id="email:" name="email:" required>
+            </div>
+
+            <div class="from-group">
+                <label for="subjek:">Subjek:</label>
+                <input type="pertanyaanumum" id="pertanyaanumum" name="pertanyaanumum">
+            </div>
+            <div>
+                <h3>Jenis Permintaan</h3>
+                <input type="checkbox">Permintaan Informasi</input>
+                <br>
+                <input type="checkbox">Permintaan Masukkan</input>
+           </div>
+            <div class="from-group">
+                <label for="pesananda:">Pesan Anda:</label>
+                <textarea name="pesananda" id="pesananda" rows="4"></textarea>
+            </div>
+            <p>Saya setuju dengan <a href="#syaratdanketentuan">syarat dan ketentuan</a> </p>
+            <button type="kirimpesan" class="kirimpesan">Kirim Pesan</button>
+             <button type="resetfrom" class="resetfrom">Reset From</button>
+</head>
+         </section>
+    </main>
+</body>
+</html>

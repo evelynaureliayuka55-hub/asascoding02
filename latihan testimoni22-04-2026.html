@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+              background: linear-gradient(135deg, blue, darkblue);
+        }
+
+        header {
+             background: linear-gradient(135deg, aqua, blue);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            text-align: left;
+        }
+
+        .card {
+            background: dodgerblue;
+            border-radius: 15px;
+            padding: 15px;
+            width: 250px;
+            text-align: justify;
+            box-shadow: 0 5px 15px navy;
+            transform: translatey(50px);
+            opacity: 0;
+            animation: fadeUp 0.8s forwards;
+            
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        .image {
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            background: deepskyblue;
+        }
+
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, blue, transparent);
+            animation: shimmer 1.5s infinite;
+        }
+
+        button {
+            background: cornflowerblue;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: lightblue;
+            transform: scale(1.1);
+        }
+
+        .card:hover {
+            transform: perspective(1000px) rotate(8deg) scale(1.05);
+            transition: 0.4s;
+        }
+
+        image {
+            margin-top: 50px;
+            margin-right: 100px;
+        }
+
+        @keyframes fadeUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes shimmer {
+            100% {
+                left: 100%;
+            }
+        }
+
+        .gambar1{
+            border-radius: 200px;
+        }
+         .gambar2{
+            border-radius: 200px;
+        }
+         .gambar3{
+            border-radius: 200px;
+        }
+
+        .photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+
+        }
+    </style>
+</head>
+
+<body>
+   <header>
+        <H1>What people say</H1>
+        <p>Discover what our satisfied customers have to say <br>
+            about their experiences with our products/services</p>
+    </header>
+
+    <section class="product-container">
+        <div class="card">
+            <img class="gambar1"src="images (2).jpg"  alt="Kopi Susu" height="80px" width="80px" margin-top="50px" margin-right="100px">
+            <H3>Sarah Johnson</H3>
+            <h6>Small Business Owner</h6>
+            <h5>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odit, nostrum dignissimos provident ipsam fugit dicta quia quasi iusto eius facilis accusantium molestiae autem?</h5>
+
+
+        </div>
+
+        <div class="card">
+            <img class="gambar2"src="download (8).jpg" alt="Kopi Susu" height="80px" width="80px" margin-top="50px"
+                margin-right="100px">
+            <h3>David Patel</h3>
+            <h6>Project Maneger</h6>
+            <h5>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo recusandae voluptas, harum deleniti adipisci tempora tempore esse, ad repudiandae dignissimos inventore accusantium saepe?</h5>
+
+        </div>
+
+        <div class="card">
+            <img class="gambar3"src="download (6).jpg" alt="Kopi Susu" height="80px" width="80px" margin-top="50px"
+                margin-right="100px">
+            <h3>Emily Carter</h3>
+            <h6>Operations Maneger</h6>
+            <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, nam non doloribus assumenda labore dolor at aspernatur repudiandae neque consequatur ullam perferendis numquam!
+
+            </h5>
+
+        </div>
+    </section>
+</body>
+
+</html>

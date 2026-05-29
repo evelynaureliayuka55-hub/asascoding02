@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Header & Menu (HTML + CSS)</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+    <Header class="site-Header" role="banner">
+        <div class="container">
+            <a href="" class="logo" aria-label="Beranda - Nama Situs">
+                <span class="mark" arial-hidden="true"></span>
+                <span class="text">NamaSitus</span>
+            </a>
+            <nav class="main-nav" role="Navigation" aria-label="Menu Utama">
+            <ul class="nav=list" role="menubar">
+                <li role="none"><a href="menuitem" href="#">Beranda</a></li>
+                <li class="dropdown" role="none" tabindex="0">
+                    <a role="menuitem" href="#" aria-haspopup="true" aria-expanded="false">Produk</a>
+                    <div class="submenu" role="menu" aria-label="sub menu produk">
+                        <a role="menuitem" href="#">Produk A</a>
+                        <a role="menuitem" href="#">Produk B</a>
+                        <a role="menuitem" href="#">Produk C</a>
+                    </div>
+                </li>
+
+                <li role="none"><a role="menuitem" href="#">Fitur</a></li>
+                <li role="none"><a role="menuitem" href="#">Harga</a></li>
+
+                <li class="nav-group" role="none" style="margin-left: 8px;">
+                    <a class="btn" role="menuitem" href="#">Daftar</a>
+                </li>
+            </ul>
+            </nav>
+        </div>
+    </Header>
+
+    <main>
+        <h1>Contoh Header & Menu</h1>
+        <p class="muted">Ini adalah contoh header yang sepenuhnya dibuat dengan HTML + CSS. untuk menoaktifkan tampilan
+            mobile slide-in, hapus elemen <code></code>
+        </p>
+    </main>
+</body>
+
+</html>

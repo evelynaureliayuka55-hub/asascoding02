@@ -1,0 +1,47 @@
+PH Informatika
+1.Buatlah pseudocode dan flowchart untuk menampilkan tulisan "Hello World"
+START
+input data
+IF Huruf MAKA 
+output "Hello World"
+Lainnya 
+output "-"
+END
+
+2. Buat pseudocode dan flowchart untuk menghitung Diskon 10% Jika belanja > 100000,jika tidak tidak ada diskon
+START
+input Harga
+IF belanja >=100000 MAKA 
+	Output"mendapat diskon 10%"
+Lainnya 
+	Output"Tidak dapat diskon"
+END
+
+3.Buat pseudocode dan flowchart untuk menghitung jumlah bilangan genap dari 1-N
+START
+input angka
+IF angka mod 2 = 0 MAKA
+	Output "bilangan Genap"
+Lainnya
+	Output "bilangan Ganjil"
+END
+
+4.Buat pseudocode dan flowchart untuk menghitung luas lingkaran (phi x r^2)
+start
+input Phi,rusuk
+luas<--Phi * r^2 
+	Output "luas lingkaran"
+End
+
+5.Buat pseudocode dan floechart untuk menentukan nilai lulus (>=75) atau tidak lulus.
+start
+input nilai
+IF nilai >=75 MAKA "Lulus"
+	Output "lulus"
+Lainnya
+	Output "Tidak lulus"
+Endif
+
+
+
+

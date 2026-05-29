@@ -1,0 +1,20 @@
+tr {
+    padding: 15px;
+    border-radius: 3px;
+}
+
+td {
+    background-color: aqua;
+    padding: 10px;
+}
+
+td:nth-child(even)
+ {
+    background-color: aquamarine;
+}
+
+td:hover 
+{
+    background-color: yellow;
+    color: black;
+}

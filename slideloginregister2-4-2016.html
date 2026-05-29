@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'poppins', sans-serif;
+
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, aqua, blue);
+    }
+
+    .container {
+        width: 800px;
+        height: 500px;
+        background: #fff;
+        border-radius: 15px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Forms wraper */
+    .forms {
+        position: none;
+        width: 100px;
+        height: 100px;
+    }
+
+    .form-box {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        transition: 0.5s ease;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #333
+    }
+
+    input {
+        margin-bottom: 15px;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    input-focus {
+        border-color: #667eea;
+    }
+
+    button {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #667eea;
+        color: #fff;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #667eea;
+    }
+
+    .toggle-text {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .toggle-text label {
+        color: #667eea;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .login {
+        opacity: 1;
+        pointer-events: auto;
+        width: 350px;
+    }
+
+    .register {
+        opacity: 0;
+        pointer-events: none;
+        margin-left: 400px;
+        width: 350px;
+    }
+
+    /* when toggle checked */
+    #toggle:checked~.forms .login {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #toggle:checked~.forms .register {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    /* Overlay */
+    .overlay {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(135deg, navy, aqua);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+        transition: all 0.5s ease;
+    }
+
+    #toggle:checked~.overlay {
+        transform: translateX(-100%);
+    }
+
+    .overlay h2 {
+        margin-bottom: 10px;
+    }
+
+    .overlay p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .overlay label {
+        padding: 10px 20px;
+        border: 1px solid darkblue;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .overlay label:hover{
+        background: #fff;
+        color: #667eea;
+    }
+</style>
+
+<body>
+
+    <div class="container">
+
+        <!--Toggle-->
+        <input type="checkbox" id="toggle">
+
+        <!--Forms-->
+        <div class="forms">
+
+            <!--Login-->
+            <div class="form-box login">
+                <h2>Login</h2>
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="password">
+                <button>Login</button>
+
+                <p class="toggle-text">
+                    Belum punya akun?
+                    <label for="toggle">Register</label>
+                </p>
+            </div>
+
+            <!--Register-->
+            <div class="from-box register">
+                <h2>Register</h2>
+                <input type="text" placeholder="Nama">
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Password">
+                <button>Register</button>
+
+                <p class="toggle-text">
+                    Sudah punya akun?
+                    <label for="toggle">Login</label>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!--Overlay-->
+        <div class="overlay">
+            <h2>Welcome</h2>
+            <p>Pilih menu untuk berpindah antara Login dan Register</p>
+            <label for="toggle">Toggle</label>
+        </div>
+    </div>
+</body>
+
+</html>
+

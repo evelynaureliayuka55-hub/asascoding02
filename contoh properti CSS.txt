@@ -1,0 +1,3 @@
+padding : mendorong Jarak dari dalam
+margin :mendorong Jarak dari luar
+

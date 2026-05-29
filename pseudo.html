@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    input:focus {
+        border-color: blue;
+    }
+
+    .simbol:hover {
+        background-color: aquamarine;
+        border-color: black;
+        width: 100px;
+        height: 80px;
+    }
+
+    .container h2 span:first-child {
+        color: orchid;
+        /* F warna  */
+    }
+
+    .container h2 span:last-child {
+        color: yellowgreen;
+        /* L warna  */
+    }
+
+    .konten h4 span:first-child {
+        color: red;
+        /* J warna  */
+    }
+
+    .konten h4 span:last-child {
+        color: pink;
+        /* F warna  */
+    }
+
+    /* Peseudo Elemnts karena titik duanya hanya satu untuk ::before/ ::after tambahkan content */
+    p::first-letter {font-size: 200%; color: blue;}
+    p::Before { content: "SayaEvelyn "; font-weight: bold;}
+    p::after {content: " Ready"; color: red;}
+</style>
+
+<body>
+    <input type="text" placeholder="Masukkan nama saya">
+    <div class="container">
+        <h2><span>F</span>ilm <span>B</span>aru</h2>
+    </div>
+    <div class="konten">
+        <h4> <span>J</span>udul <span>F</span>ilm </h4>
+    </div>
+    <button class="simbol">klik saya</button>
+    <p>Anak kelas 7C sampai dengan 7J</p>
+</body>
+</html>

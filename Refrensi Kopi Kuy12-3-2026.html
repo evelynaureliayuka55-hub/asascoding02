@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: blue;
+        }
+
+        header {
+            background: aqua;
+            color: darkblue;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            text-align: left;
+        }
+
+        .card {
+            background: dodgerblue;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px navy;
+            transform: translatey(50px);
+            opacity: 0;
+            animation: fadeUp 0.8s forwards;
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        .image {
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            background: deepskyblue;
+        }
+
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, blue, transparent);
+            animation: shimmer 1.5s infinite;
+        }
+
+        button {
+            background: cornflowerblue;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: lightblue;
+            transform: scale(1.1);
+        }
+
+        .card:hover {
+            transform: perspective(1000px) rotate(8deg) scale(1.05);
+            transition: 0.4s;
+        }
+
+        image {
+            margin-top: 50px;
+            margin-right: 100px;
+        }
+
+        @keyframes fadeUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes shimmer {
+            100% {
+                left: 100%;
+            }
+        }
+
+        .photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <H1>Apa Kata Mereka?</H1>
+        <p>Kami berikan fakta dan data karena kepuasan konsumen selalu nomor 1 untuk kami</p>
+    </header>
+
+    <section class="product-container">
+        <div class="card">
+            <img src="images (2).jpg" alt="Kopi Susu" height="80px" width="80px" margin-top="50px" margin-right="100px">
+            <H3>Benny Oktavian</H3>
+            <h6>Mahasiswa</h6>
+            <h5>"Perdana kesini langsung merasa cocok dari segi tempat dan rasa. Baristanya ramai dan pelayanannya
+                maksimal, tidak sungkan bertanya keinginan pengunjung."</h5>
+
+
+        </div>
+
+        <div class="card">
+            <img src="download (6).jpg" alt="Kopi Susu" height="80px" width="80px" margin-top="50px"
+                margin-right="100px">
+            <h3>Rena Oktaviana</h3>
+            <h6>Karyawan Swasta</h6>
+            <h5>"Asik buat santai sm tmn2, tempatnya nyaman dan yg bikin seru banyak game2nya yg bs dimainkan bareng
+                tmn2 atau saudara, menunya enak2, pokoknya recomend banget deh tempatnya wajib coba guys!!! Pelayanannya
+                ramah banget dΥ</h5>
+
+        </div>
+
+        <div class="card">
+            <img src="download (8).jpg" alt="Kopi Susu" height="80px" width="80px" margin-top="50px"
+                margin-right="100px">
+            <h3>Bagas Renaldo</h3>
+            <h6>Dosen</h6>
+            <h5>"Tempat nya nyaman sekali pasti kalo kalian dateng betah _ selain tempat yang nyaman lalu pelayanan nya
+                good banget... dan kalian yang datang ke kopi kuy jangan lewatkan permainan yang disediakan oleh kopi
+                kuy , banyak banget game nya!"
+            </h5>
+
+        </div>
+    </section>
+
+    <figure class="photo">
+        <img src="download (7).jpg" alt="Foto profil Evelyn">
+    </figure>
+</body>
+
+</html>
